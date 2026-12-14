@@ -60,6 +60,7 @@ Future Improvements
 - Better user experience and accessibility.
 
 Project Information
+
 Project Name: KAKUZ Smart Attendance System
 
 Developer: Muhammad Muhammad
