@@ -61,9 +61,13 @@ Future Improvements
 
 Project Information
 Project Name: KAKUZ Smart Attendance System
+
 Developer: Muhammad Muhammad
+
 GitHub Username: kakuz-bot
+
 Project Type: Web-Based Application
+
 Field: Computer Science / Software Development
 
 License
